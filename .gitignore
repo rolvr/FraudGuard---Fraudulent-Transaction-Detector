@@ -1,0 +1,22 @@
+# Raw Kaggle data — too large for git
+data/raw/
+data/processed/*.npy
+
+# Small trained model files are committed for the hosted Streamlit demo.
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
